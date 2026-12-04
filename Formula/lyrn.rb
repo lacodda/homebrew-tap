@@ -1,21 +1,21 @@
-# Written by tools/update.py from packages.json and the v2.23.0 release - edit those, not this file.
+# Written by tools/update.py from packages.json and the v2.24.0 release - edit those, not this file.
 class Lyrn < Formula
   desc "Start a new web application on the lacodda line's stack with one command"
   homepage "https://lyrn.lacodda.com"
-  version "2.23.0"
+  version "2.24.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/lacodda/lyrn/releases/download/v2.23.0/lyrn-v2.23.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d20ff023a8f6873e18152d562653892f1cd9fdcbee609ec2367db325c087b735"
+      url "https://github.com/lacodda/lyrn/releases/download/v2.24.0/lyrn-v2.24.0-aarch64-apple-darwin.tar.gz"
+      sha256 "c3f09bbb8d9e5fc9767dea6a37534bb5546e8dba469e32ac806ee6e5f1ea3014"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/lacodda/lyrn/releases/download/v2.23.0/lyrn-v2.23.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "916f3050e6b9f5580cb8009704f2b20e6b5e39897464f9bbf10477a07e691544"
+      url "https://github.com/lacodda/lyrn/releases/download/v2.24.0/lyrn-v2.24.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "bde4c9b17ccb1e9d7158bdcb0c24cc161d876aae5b4978626fb8d09ce1145502"
     end
   end
 
