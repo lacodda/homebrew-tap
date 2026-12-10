@@ -1,21 +1,21 @@
-# Written by tools/update.py from packages.json and the v1.27.1 release - edit those, not this file.
+# Written by tools/update.py from packages.json and the v1.28.0 release - edit those, not this file.
 class Kasl < Formula
   desc "Work activity tracker: workday and break detection, tasks and reports"
   homepage "https://kasl.lacodda.com"
-  version "1.27.1"
+  version "1.28.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/lacodda/kasl/releases/download/v1.27.1/kasl-v1.27.1-aarch64-apple-darwin.tar.gz"
-      sha256 "44c116494b5e4ea03f99c81ed92254a7bba03e2bd5cec62ff741303842bc242d"
+      url "https://github.com/lacodda/kasl/releases/download/v1.28.0/kasl-v1.28.0-aarch64-apple-darwin.tar.gz"
+      sha256 "e3d6773d7e3403bafe2fdd8330a2355573233eb04ebade7da61936036c54c4f9"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/lacodda/kasl/releases/download/v1.27.1/kasl-v1.27.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4a281fe083e0342594fd98682632ff4ce40a99bb9c5ee71c0be29d3f3f6cf5f4"
+      url "https://github.com/lacodda/kasl/releases/download/v1.28.0/kasl-v1.28.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "76de44ed766cb4c6f1d7977c4357c84e942d604ef9d27d19db01d2a114e9bc47"
     end
   end
 
