@@ -23,12 +23,14 @@ import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
-# Homebrew's platform blocks, and the Rust target each one takes.
+# Homebrew's platform blocks, and the Rust targets each one takes: the first
+# the release carries. On Linux a static build comes first - it starts on any
+# machine, and one built against a C library only where it is as new.
 PLATFORMS = [
-    ("on_macos", "on_arm", "aarch64-apple-darwin"),
-    ("on_macos", "on_intel", "x86_64-apple-darwin"),
-    ("on_linux", "on_intel", "x86_64-unknown-linux-gnu"),
-    ("on_linux", "on_arm", "aarch64-unknown-linux-gnu"),
+    ("on_macos", "on_arm", ["aarch64-apple-darwin"]),
+    ("on_macos", "on_intel", ["x86_64-apple-darwin"]),
+    ("on_linux", "on_intel", ["x86_64-unknown-linux-musl", "x86_64-unknown-linux-gnu"]),
+    ("on_linux", "on_arm", ["aarch64-unknown-linux-musl", "aarch64-unknown-linux-gnu"]),
 ]
 
 
@@ -53,9 +55,10 @@ def class_name(name):
 def render(package, tag, assets):
     name, version = package["name"], tag.removeprefix("v")
     blocks = {}
-    for os_block, arch_block, target in PLATFORMS:
-        archive = f"{name}-{tag}-{target}.tar.gz"
-        if archive not in assets:
+    for os_block, arch_block, targets in PLATFORMS:
+        archives = [f"{name}-{tag}-{target}.tar.gz" for target in targets]
+        archive = next((archive for archive in archives if archive in assets), None)
+        if archive is None:
             continue
         sha256 = hashlib.sha256(fetch(assets[archive])).hexdigest()
         blocks.setdefault(os_block, []).append(
