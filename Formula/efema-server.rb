@@ -1,25 +1,25 @@
-# Written by tools/update.py from packages.json and the v0.14.0 release - edit those, not this file.
+# Written by tools/update.py from packages.json and the v0.15.0 release - edit those, not this file.
 class EfemaServer < Formula
   desc "Sync relay for local-first apps: it keeps changes in order and cannot read them"
   homepage "https://lacodda.github.io/efema/"
-  version "0.14.0"
+  version "0.15.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/lacodda/efema/releases/download/v0.14.0/efema-server-v0.14.0-aarch64-apple-darwin.tar.gz"
-      sha256 "13d92e910aff4f437755109abe77ba433459c2c88a26321cfb39d7dada7b5337"
+      url "https://github.com/lacodda/efema/releases/download/v0.15.0/efema-server-v0.15.0-aarch64-apple-darwin.tar.gz"
+      sha256 "48700103c9347fc7ec9573c2e3411c71c721bcf23109976d07b9c231ad0cd303"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/lacodda/efema/releases/download/v0.14.0/efema-server-v0.14.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6ce1680ef39556557b9b9054014b67b0c7d18ffc262978b45c50ddd471fa43b3"
+      url "https://github.com/lacodda/efema/releases/download/v0.15.0/efema-server-v0.15.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d5703bf99bac131acef70234dbc53d30e670653b0751d95d6f80462f188c6ceb"
     end
     on_arm do
-      url "https://github.com/lacodda/efema/releases/download/v0.14.0/efema-server-v0.14.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ed7f8b45f6962e7c82b3d5ba384bdb82098954769a4e144fca7745560a1f8d8b"
+      url "https://github.com/lacodda/efema/releases/download/v0.15.0/efema-server-v0.15.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4664a38732daeccd45fb3f52366860cf61b224ffdc4dea3e852efce6cff125b7"
     end
   end
 
