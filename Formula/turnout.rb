@@ -1,25 +1,25 @@
-# Written by tools/update.py from packages.json and the v1.10.0 release - edit those, not this file.
+# Written by tools/update.py from packages.json and the v1.11.0 release - edit those, not this file.
 class Turnout < Formula
   desc "Point local apps at any backend stand, keep servers and secrets, and deploy"
   homepage "https://lacodda.github.io/turnout/"
-  version "1.10.0"
+  version "1.11.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/lacodda/turnout/releases/download/v1.10.0/turnout-v1.10.0-aarch64-apple-darwin.tar.gz"
-      sha256 "0156cc211fbddcf907610df40588d67fa8967af3010fb3351811658f3b6678a6"
+      url "https://github.com/lacodda/turnout/releases/download/v1.11.0/turnout-v1.11.0-aarch64-apple-darwin.tar.gz"
+      sha256 "58506f0444f0be65134eb7d9dde8f3ee6c0a7dd454cc556010fbd782a8138793"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/lacodda/turnout/releases/download/v1.10.0/turnout-v1.10.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "46fc411063f4b37551f2a9cf4452598ada9a3be45947b2ff93970531f545c5f2"
+      url "https://github.com/lacodda/turnout/releases/download/v1.11.0/turnout-v1.11.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "6f0101717d7db1737e38077a8f7fc6e0f58542729db1bf8b7dbb9f2afd9db495"
     end
     on_arm do
-      url "https://github.com/lacodda/turnout/releases/download/v1.10.0/turnout-v1.10.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "2dbdc2538415884a25d81312c6412bb6ecf7f660415f38fcaaf98c1a917b9054"
+      url "https://github.com/lacodda/turnout/releases/download/v1.11.0/turnout-v1.11.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "fd73b6a696590b51453e4358ae21257ebe08662371f4b9b15fd565ec5fdbb63e"
     end
   end
 
